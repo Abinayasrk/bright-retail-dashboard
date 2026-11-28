@@ -1,0 +1,73 @@
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #F7F9F7;
+}
+
+.workspace {
+  flex: 1;
+  min-width: 0;
+  padding: 32px;
+}
+
+.filters {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #E0EAE5;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.error {
+  padding: 16px;
+  color: #BD4545;
+  background: #FDEAEA;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.loading {
+  color: #71847E;
+  padding: 24px 0;
+}
+
+@media (max-width: 1024px) {
+  .workspace {
+    padding: 24px;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .workspace {
+    padding: 20px 14px;
+    width: 100%;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+    align-items: stretch;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}

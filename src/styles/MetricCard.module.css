@@ -1,0 +1,35 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #e0eae5;
+  border-radius: 16px;
+  padding: 20px 18px;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 14px rgba(22, 49, 45, 0.06);
+}
+
+.label {
+  color: #71847e;
+  font-size: 14px;
+  margin: 0;
+}
+
+.value {
+  color: #16312d;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+.description {
+  color: #126e66;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  margin: 0;
+}

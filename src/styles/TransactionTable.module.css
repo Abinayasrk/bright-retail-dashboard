@@ -1,0 +1,286 @@
+.container {
+  background: #fff;
+  border: 1px solid #E0EAE5;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 24px;
+  min-width: 0;
+  width: 100%;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.heading h2 {
+  color: #16312D;
+  font-size: 20px;
+  margin: 0;
+}
+
+.heading p {
+  color: #71847E;
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+
+.heading > span {
+  color: #126E66;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table th {
+  background: #E5F3EE;
+  color: #16312D;
+  padding: 14px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #EDF1EE;
+  color: #40534E;
+  font-size: 13px;
+}
+
+.table tbody tr:hover {
+  background: #F7F9F7;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.completed {
+  background: #E5F3EE;
+  color: #126E66;
+}
+
+.pending {
+  background: #FFF3DF;
+  color: #A56812;
+}
+
+.refunded,
+.failed {
+  background: #FDEAEA;
+  color: #BD4545;
+}
+
+.empty {
+  text-align: center;
+  padding: 32px !important;
+}
+
+.mobileCards {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 16px;
+    margin-top: 20px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .heading h2 {
+    font-size: 18px;
+  }
+
+  .heading > span {
+    font-size: 11px;
+  }
+
+  .tableWrapper {
+    display: none;
+  }
+
+  .mobileCards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .transactionCard {
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #E0EAE5;
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #EDF1EE;
+  }
+
+  .cardTop > div,
+  .cardDetails > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+  }
+
+  .cardTop strong {
+    color: #16312D;
+    font-size: 14px;
+  }
+
+  .cardLabel {
+    color: #71847E;
+    font-size: 11px;
+  }
+
+  .cardDetails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 12px;
+    padding-top: 14px;
+  }
+
+  .cardDetails strong {
+    color: #40534E;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+}
+/* Pagination */
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #EDF1EE;
+}
+
+.pageInfo {
+  color: #71847E;
+  font-size: 13px;
+}
+
+.pageControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pageNumbers {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pageButton,
+.pageNumber {
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #DCE7E1;
+  border-radius: 8px;
+  background: #fff;
+  color: #16312D;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pageButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageNumber.currentPage {
+  background: #126E66;
+  color: #fff;
+  border-color: #126E66;
+}
+
+.mobilePageInfo {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .pagination {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .pageInfo {
+    text-align: center;
+  }
+
+  .pageControls {
+    justify-content: space-between;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .pageNumbers {
+    display: none;
+  }
+
+  .mobilePageInfo {
+    display: block;
+    color: #16312D;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .pageButton {
+    padding: 10px 12px;
+    min-height: 42px;
+  }
+}
+/* Sorting */
+.sortButton {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.sortButton:hover {
+  color: #126E66;
+}

@@ -1,0 +1,75 @@
+.dateFilters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dateFilters label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #71847e;
+  font-size: 13px;
+}
+
+.dateFilters input,
+.statusSelect {
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #dce7e1;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #16312d;
+  font: inherit;
+  font-size: 13px;
+}
+
+@media (max-width: 767px) {
+  .dateFilters {
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .dateFilters label {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .dateFilters input {
+    width: 100%;
+    min-width: 0;
+  }
+}
+.statusFilter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #71847e;
+  font-size: 13px;
+}
+
+.statusSelect {
+  min-height: 42px;
+  min-width: 160px;
+  padding: 8px 12px;
+  border: 1px solid #dce7e1;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #16312d;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .statusFilter {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .statusSelect {
+    width: 100%;
+    min-width: 0;
+  }
+}
