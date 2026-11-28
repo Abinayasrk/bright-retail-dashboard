@@ -1,0 +1,47 @@
+BRIGHT RETAIL DASHBOARD — COMPLETION NOTE
+
+Project Bright Retail Dashboard
+
+Live deployment https://bright-retail-dashboard.vercel.app/
+
+Repository https://github.com/Abinayasrk/bright-retail-dashboard
+
+Summary A responsive retail operations dashboard was developed using
+React and Vite. The dashboard displays transaction records and key
+metrics, with date-range and status filtering.
+
+Implemented features - Transaction data loading from the configured API
+endpoint. - KPI cards for Gross Sales, Completed Orders, Pending Orders,
+and Refunds. - Date-range filtering. - Status filtering for All,
+Completed, Pending, Refunded, and Failed. - Combined date and status
+filtering. - Responsive layouts for desktop, tablet, and mobile. -
+Mobile navigation drawer and transaction cards. - Transaction
+pagination. - README documentation and live deployment link.
+
+QA and observed results - Default dataset: 80 transactions. - Gross
+Sales: ₹80,526. - Completed: 48. - Pending: 17. - Refunded: 9. - Failed:
+6. - Date range 2026-11-01 to 2026-11-10: 18 transactions; 12 Completed,
+2 Pending, 3 Refunded, and 1 Failed; Gross Sales ₹15,785. - Combined
+date-range and Completed filter: 12 transactions; Gross Sales ₹15,785. -
+Clearing filters restored the default 80-transaction view and KPI
+values. - User confirmed the live Vercel deployment was working.
+
+Testing notes and limitations - Responsive behavior at 1440px, 768px,
+and 390px was tested during the development workflow. - Status and date
+filter results listed above were tested and recorded. - The browser
+console showed a missing favicon request (HTTP 404); this did not
+prevent the dashboard from loading. - A successful Vercel deployment was
+confirmed by the user. - Do not interpret this note as independent
+verification of every browser, device, or build environment. -
+Screenshot evidence should be saved separately and the
+Evidence_Reference entries in QA_TEST_CASES.csv should be updated to
+match the actual screenshot filenames. - The mock API must be available
+wherever the application expects live transaction data. Confirm the
+production data/API configuration separately if the deployed app is
+intended to work independently of the local development API.
+
+Deliverables - React source code in the GitHub repository. - README.md
+with project overview and setup information. - QA_TEST_CASES.csv. - Live
+Vercel deployment.
+
+Prepared: 29 November 2026
