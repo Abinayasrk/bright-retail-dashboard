@@ -1,3 +1,4 @@
+
 import React, { useEffect, useMemo, useState } from 'react';
 import styles from './styles/App.module.css';
 
@@ -26,9 +27,7 @@ export default function App() {
   useEffect(() => {
     const loadTransactions = async () => {
       try {
-        const response = await fetch(
-          'http://localhost:8765/api/transactions'
-        );
+        const response = await fetch('/transactions.json');
 
         if (!response.ok) {
           throw new Error('Unable to load transactions.');
